@@ -1,0 +1,37 @@
+{
+  "model_type": "stock_lstm_model",
+  "features": [
+    "close",
+    "volume",
+    "sma_5",
+    "sma_20",
+    "ema_12",
+    "ema_26",
+    "macd",
+    "macd_signal",
+    "rsi",
+    "bb_upper",
+    "bb_middle",
+    "bb_lower",
+    "volume_sma",
+    "price_change",
+    "price_change_5d",
+    "atr_pct",
+    "obv",
+    "stoch_k14",
+    "adx_14",
+    "rsi_7",
+    "rsi_21",
+    "momentum_10",
+    "mfi_14"
+  ],
+  "sequence_length": 60,
+  "num_classes": 3,
+  "labels": {
+    "0": "SELL",
+    "1": "HOLD",
+    "2": "BUY"
+  },
+  "threshold": 0.45,
+  "trained_date": "2025-10-28T15:25:22.266980"
+}

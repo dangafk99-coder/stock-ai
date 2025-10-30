@@ -1,0 +1,9 @@
+This is a placeholder file for the AI model.
+The actual LSTM model will be placed here after training.
+
+Training process:
+1. Run ai_training/data_collector.py to collect data
+2. Run ai_training/stock_predictor_trainer.py to train the model
+3. Copy the generated .tflite file to this directory
+
+For now, the app will use fallback predictions when the model is not available.

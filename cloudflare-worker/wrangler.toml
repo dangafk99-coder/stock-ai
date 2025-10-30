@@ -1,0 +1,15 @@
+name = "stock-prophet-vn-api"
+main = "index.js"
+compatibility_date = "2023-12-01"
+
+[env.production]
+routes = [
+  { pattern = "api.stockprophet.workers.dev/*", zone_id = "" }
+]
+
+[vars]
+ENVIRONMENT = "production"
+
+# Enable these for production
+# [secrets]
+# Add any API keys here if needed

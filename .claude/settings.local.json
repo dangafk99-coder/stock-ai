@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter pub run build_runner build:*)",
+      "Bash(flutter pub get:*)",
+      "Bash(flutter run:*)",
+      "Bash(timeout 180 flutter run:*)",
+      "Bash(killall:*)",
+      "Bash(pkill:*)",
+      "Bash(flutter emulators:*)",
+      "Bash(xcrun simctl:*)",
+      "Bash(flutter devices:*)",
+      "Bash(flutter clean:*)",
+      "Bash(timeout:*)",
+      "mcp__ide__getDiagnostics",
+      "Bash(flutter build:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(__NEW_LINE__ cd /Users/dang/Documents/stock_prophet_vn git init git config user.email \"dang@example.com\" git config user.name \"Dang\" git add . git log --oneline)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
